@@ -11,7 +11,7 @@
   <a href="#verificación-y-evidencia">Evidencia</a>
 </p>
 
-Una persona que encuentra una mascota escanea la placa con la cámara del teléfono y accede a una ficha de contacto. Su responsable puede cambiar el canal desde un panel y **seguir usando el mismo QR**. La aplicación funciona en una red local con Python 3 y su biblioteca estándar.
+<p align="justify">Una persona que encuentra una mascota escanea la placa con la cámara del teléfono y accede a una ficha de contacto. Su responsable puede cambiar el canal desde un panel y <strong>seguir usando el mismo QR</strong>. La aplicación funciona en una red local con Python 3 y su biblioteca estándar.</p>
 
 ## Recorrido de la demo
 
@@ -22,20 +22,22 @@ Una persona que encuentra una mascota escanea la placa con la cámara del teléf
     <th scope="col">3. Actualizar los datos</th>
   </tr>
   <tr>
-    <td align="center"><img src="docs/placa.png" width="205" alt="Pantalla con el código QR de prueba"></td>
-    <td align="center"><img src="docs/ficha.png" width="205" alt="Ficha móvil de Luna y botón de contacto"></td>
+    <td align="center"><img src="docs/placa-qr.png" width="205" alt="Pantalla con el código QR de prueba"></td>
+    <td align="center"><img src="docs/ficha-luna.png" width="205" alt="Ficha móvil de Luna y botón de contacto"></td>
     <td align="center"><img src="docs/panel.png" width="205" alt="Panel de edición de la ficha"></td>
   </tr>
   <tr>
-    <td>La cámara abre la ficha sin instalar una app.</td>
-    <td>El botón muestra una vista previa del canal elegido.</td>
-    <td>El mismo código muestra el canal o rasgo actualizado.</td>
+    <td align="justify">La cámara abre la ficha sin instalar una app.</td>
+    <td align="justify">El botón muestra una vista previa del canal elegido.</td>
+    <td align="justify">El mismo código muestra el canal o rasgo actualizado.</td>
   </tr>
 </table>
 
-La demo también incluye [tarjetas de oferta](docs/oferta-7990.png) de **$5.000 y $7.990 CLP** para registrar interés en una sesión, sin cobro ni envío de datos.
+<p align="justify">La demo también incluye <a href="docs/oferta-7990.png">tarjetas de oferta</a> de <strong>$5.000 y $7.990 CLP</strong> para registrar interés en una sesión, sin cobro ni envío de datos.</p>
 
 ## Puesta en marcha
+
+<div align="justify">
 
 1. Descarga el proyecto con **Code → Download ZIP** o clónalo con Git.
 2. En la carpeta del proyecto, ejecuta:
@@ -48,7 +50,11 @@ La demo también incluye [tarjetas de oferta](docs/oferta-7990.png) de **$5.000 
 3. Conecta el computador y el teléfono a la **misma Wi-Fi privada**. Escanea el QR que genera la app. El de las capturas corresponde a otra ejecución.
 4. En la terminal encontrarás los enlaces del panel y de las ofertas. Cambia el canal en el panel, guarda y vuelve a escanear la placa para confirmar el cambio. Para terminar, usa **Ctrl+C**.
 
-> La app es un prototipo local. La ficha de ejemplo permite recorrer el flujo sin publicar teléfonos. El MVP no envía mensajes ni tramita pagos. Los cambios se guardan en `.local/ficha.json`.
+</div>
+
+<blockquote>
+<p align="justify">La app es un prototipo local. La ficha de ejemplo permite recorrer el flujo sin publicar teléfonos. El MVP no envía mensajes ni tramita pagos. Los cambios se guardan en <code>.local/ficha.json</code>.</p>
+</blockquote>
 
 ## Estructura del repositorio
 
@@ -60,7 +66,7 @@ La demo también incluye [tarjetas de oferta](docs/oferta-7990.png) de **$5.000 
 | [`evidencia/`](evidencia/) | Mediciones HTTP e instrumento de campo. |
 | [`docs/`](docs/) | Capturas y recursos visuales del README. |
 
-Los archivos `servidor.py` y `verificar.py` en la raíz conservan los comandos citados en el informe.
+<p align="justify">Los archivos <code>servidor.py</code> y <code>verificar.py</code> en la raíz conservan los comandos citados en el informe.</p>
 
 ## Verificación y evidencia
 
@@ -68,7 +74,11 @@ Los archivos `servidor.py` y `verificar.py` en la raíz conservan los comandos c
 python3 verificar.py nueva_prueba.csv
 ```
 
+<div align="justify">
+
 - **[Pruebas técnicas](evidencia/pruebas_tecnicas.csv):** 20 solicitudes HTTP registradas. El verificador comprueba la ficha, la edición con la misma URL y las tarjetas de oferta.
 - **[Registro de campo](evidencia/Registro.txt):** plantilla vacía para las sesiones con participantes.
 
-El archivo técnico mide respuestas del servidor local. Para una prueba con personas se utiliza un registro de campo independiente. El módulo generador de QR conserva su [licencia MIT](placa_qr/terceros/LICENCIA-QR.txt).
+</div>
+
+<p align="justify">El archivo técnico mide respuestas del servidor local. Para una prueba con personas se utiliza un registro de campo independiente. El módulo generador de QR conserva su <a href="placa_qr/terceros/LICENCIA-QR.txt">licencia MIT</a>.</p>
