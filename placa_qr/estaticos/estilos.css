@@ -22,3 +22,9 @@ input,select{display:block;width:100%;margin-top:5px;padding:10px;font:inherit;b
 .address{overflow-wrap:anywhere;text-align:center;font-size:.85rem}
 dialog{border:1px solid #b9cebe;border-radius:18px;max-width:min(380px,calc(100% - 30px));padding:24px;color:#19362b}
 dialog::backdrop{background:#17392d99}
+
+.description,
+.note {
+    text-align: justify;
+    hyphens: auto;
+}

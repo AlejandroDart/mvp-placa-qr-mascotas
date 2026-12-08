@@ -1,4 +1,4 @@
-"""Lectura y escritura de la ficha ficticia sin alterar los datos de ejemplo."""
+"""Lectura y escritura de la ficha de ejemplo sin alterar los datos de ejemplo."""
 
 import json
 from pathlib import Path

@@ -28,7 +28,7 @@ Una persona que encuentra una mascota escanea la placa con la cámara del teléf
   </tr>
   <tr>
     <td>La cámara abre la ficha sin instalar una app.</td>
-    <td>El botón confirma el canal de contacto simulado.</td>
+    <td>El botón muestra una vista previa del canal elegido.</td>
     <td>El mismo código muestra el canal o rasgo actualizado.</td>
   </tr>
 </table>
@@ -48,29 +48,27 @@ La demo también incluye [tarjetas de oferta](docs/oferta-7990.png) de **$5.000 
 3. Conecta el computador y el teléfono a la **misma Wi-Fi privada**. Escanea el QR que genera la app. El de las capturas corresponde a otra ejecución.
 4. En la terminal encontrarás los enlaces del panel y de las ofertas. Cambia el canal en el panel, guarda y vuelve a escanear la placa para confirmar el cambio. Para terminar, usa **Ctrl+C**.
 
-> La ficha representa una mascota ficticia. Los botones simulan contactos y reservas. Los cambios se guardan en `.local/` y puedes recuperar el perfil de ejemplo eliminando el archivo local `ficha.json`.
+> La app es un prototipo local. La ficha de ejemplo permite recorrer el flujo sin publicar teléfonos. El MVP no envía mensajes ni tramita pagos. Los cambios se guardan en `.local/ficha.json`.
 
 ## Estructura del repositorio
 
 | Carpeta | Qué contiene |
 | --- | --- |
 | [`placa_qr/`](placa_qr/) | Servidor, pantallas, almacenamiento local, estilos y generador de QR. |
-| [`datos/`](datos/) | Perfil ficticio que se carga al iniciar. |
-| [`scripts/`](scripts/) | Prueba técnica y generador del escenario sintético. |
-| [`evidencia/`](evidencia/) | Datos de prueba, escenario sintético e instrumento de campo. |
+| [`datos/`](datos/) | Ficha de ejemplo que se carga al iniciar. |
+| [`scripts/`](scripts/) | Verificación técnica de la aplicación. |
+| [`evidencia/`](evidencia/) | Mediciones HTTP e instrumento de campo. |
 | [`docs/`](docs/) | Capturas y recursos visuales del README. |
 
-Los archivos `servidor.py`, `verificar.py` y `simular.py` en la raíz ejecutan los módulos correspondientes y conservan los comandos citados en el informe.
+Los archivos `servidor.py` y `verificar.py` en la raíz conservan los comandos citados en el informe.
 
 ## Verificación y evidencia
 
 ```sh
 python3 verificar.py nueva_prueba.csv
-python3 simular.py
 ```
 
 - **[Pruebas técnicas](evidencia/pruebas_tecnicas.csv):** 20 solicitudes HTTP registradas. El verificador comprueba la ficha, la edición con la misma URL y las tarjetas de oferta.
-- **[Escenario sintético](evidencia/escenario_sintetico.csv):** valores ficticios para ensayar el cálculo de los indicadores del informe.
 - **[Registro de campo](evidencia/Registro.txt):** plantilla vacía para las sesiones con participantes.
 
-La configuración local, los datos sintéticos y las comprobaciones del servidor se mantienen separados. El módulo generador de QR conserva su [licencia MIT](placa_qr/terceros/LICENCIA-QR.txt).
+El archivo técnico mide respuestas del servidor local. Para una prueba con personas se utiliza un registro de campo independiente. El módulo generador de QR conserva su [licencia MIT](placa_qr/terceros/LICENCIA-QR.txt).

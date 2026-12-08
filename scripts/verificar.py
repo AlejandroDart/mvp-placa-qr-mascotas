@@ -36,7 +36,7 @@ def run_server(ficha):
             request(base + "estilos.css", "box-sizing")
             request(base + "perro.svg", "<svg")
             request(profile, "¿Encontraste a")
-            request(panel, "Guardar ficha de prueba")
+            request(panel, "Guardar cambios")
             data = dict(clave=key, nombre="Luna", especie="Perra", identificacion="Collar verde", canal="Llamada")
             request(base + "editar", "La ficha se actualizó", data)
             request(profile, "Abrir contacto · Llamada")
