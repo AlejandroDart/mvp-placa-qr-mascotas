@@ -1,0 +1,59 @@
+REGISTRO DE CAMPO
+Fecha, entorno, versión y responsable de observación:
+Incidencias antes de comenzar:
+
+HALLAZGO (primera ejecución)
+ID | Android/iOS | abrió ficha S/N | canal correcto S/N | segundos | ayuda S/N | primer bloqueo | observación anónima
+H01 | | | | | | |
+H02 | | | | | | |
+H03 | | | | | | |
+H04 | | | | | | |
+H05 | | | | | | |
+H06 | | | | | | |
+H07 | | | | | | |
+H08 | | | | | | |
+H09 | | | | | | |
+H10 | | | | | | |
+H11 | | | | | | |
+H12 | | | | | | |
+H13 | | | | | | |
+H14 | | | | | | |
+H15 | | | | | | |
+H16 | | | | | | |
+H17 | | | | | | |
+H18 | | | | | | |
+H19 | | | | | | |
+H20 | | | | | | |
+
+TUTORES · UNA OFERTA AL AZAR POR PERSONA, CON CUPOS A/B
+ID | precio | marcó interés S/N | objeta conectividad S/N | entrevista S/N | motivo o cita anónima
+A01 | 5000 | | | |
+A02 | 5000 | | | |
+A03 | 5000 | | | |
+A04 | 5000 | | | |
+A05 | 5000 | | | |
+A06 | 5000 | | | |
+A07 | 5000 | | | |
+A08 | 5000 | | | |
+A09 | 5000 | | | |
+A10 | 5000 | | | |
+A11 | 5000 | | | |
+A12 | 5000 | | | |
+A13 | 5000 | | | |
+A14 | 5000 | | | |
+A15 | 5000 | | | |
+B01 | 7990 | | | |
+B02 | 7990 | | | |
+B03 | 7990 | | | |
+B04 | 7990 | | | |
+B05 | 7990 | | | |
+B06 | 7990 | | | |
+B07 | 7990 | | | |
+B08 | 7990 | | | |
+B09 | 7990 | | | |
+B10 | 7990 | | | |
+B11 | 7990 | | | |
+B12 | 7990 | | | |
+B13 | 7990 | | | |
+B14 | 7990 | | | |
+B15 | 7990 | | | |
