@@ -23,6 +23,10 @@ input,select{display:block;width:100%;margin-top:5px;padding:10px;font:inherit;b
 dialog{border:1px solid #b9cebe;border-radius:18px;max-width:min(380px,calc(100% - 30px));padding:24px;color:#19362b}
 dialog::backdrop{background:#17392d99}
 
+.titulo-justificado {
+    text-align: justify;
+}
+
 .description,
 .note {
     text-align: justify;

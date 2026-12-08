@@ -8,7 +8,7 @@ def page(title, body):
 
 def profile_page(profile):
     return page("Ficha de mascota", f"""
-    <p class="eyebrow">Placa QR para mascotas</p><h1>¿Encontraste a {profile['nombre']}?</h1>
+    <p class="eyebrow">Placa QR para mascotas</p><h1 class="titulo-justificado">¿Encontraste a {profile['nombre']}?</h1>
     <p class="description">Usa el canal elegido por su persona responsable.</p>
     <img class="portrait" src="/perro.svg" alt="Ilustración de una perra con collar verde">
     <div class="pet"><h2>{profile['nombre']}</h2><p>{profile['especie']} · {profile['identificacion']}</p></div>
@@ -23,7 +23,7 @@ def profile_page(profile):
 
 def plate_page(url):
     return page("Placa QR para mascotas", f"""
-    <p class="eyebrow">Identificación de mascotas</p><h1>¿Encontraste una mascota?</h1>
+    <p class="eyebrow">Identificación de mascotas</p><h1 class="titulo-justificado">¿Encontraste una mascota?</h1>
     <p class="description">Escanea el código para avisar a su persona responsable.</p>
     <img class="qr" src="/qr.svg" alt="Código QR de acceso a la ficha de la mascota">
     <p class="address">{escape(url)}</p>
