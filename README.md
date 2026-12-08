@@ -22,9 +22,9 @@
     <th scope="col">3. Actualizar los datos</th>
   </tr>
   <tr>
-    <td align="center"><img src="docs/placa-qr.png" width="205" alt="Pantalla con el código QR de prueba"></td>
-    <td align="center"><img src="docs/ficha-luna.png" width="205" alt="Ficha móvil de Luna y botón de contacto"></td>
-    <td align="center"><img src="docs/panel.png" width="205" alt="Panel de edición de la ficha"></td>
+    <td align="center"><img src="docs/demo/placa-qr.png" width="205" alt="Pantalla con el código QR de prueba"></td>
+    <td align="center"><img src="docs/demo/ficha-luna.png" width="205" alt="Ficha móvil de Luna y botón de contacto"></td>
+    <td align="center"><img src="docs/demo/panel.png" width="205" alt="Panel de edición de la ficha"></td>
   </tr>
   <tr>
     <td align="justify">La cámara abre la ficha sin instalar una app.</td>
